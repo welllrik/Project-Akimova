@@ -90,7 +90,7 @@ int total = price * tickets;
 Console.WriteLine();
 Console.WriteLine(">>> ВАШ ЗАКАЗ <<<");
 Console.WriteLine($"Клиент: {name}");
-Console.WriteLine($"Фильm: {movie}");
+Console.WriteLine($"Фильм: {movie}");
 Console.WriteLine($"Зал: {hall}");
 Console.WriteLine($"Билетов: {tickets}");
 Console.WriteLine($"Сумма к оплате: {total} руб.");
